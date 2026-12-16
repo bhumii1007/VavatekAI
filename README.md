@@ -1,49 +1,60 @@
 # Vavatek AI – Autonomous 3D Navigation Agent
 
+<p align="center">
+  <b>AI-Powered 3D Navigation and Obstacle Avoidance System</b>
+</p>
+
+## 🚀 Live Demo
+
+**Website:** https://vavatekai.onrender.com
+
+**GitHub Repository:** https://github.com/bhumii1007/VavatekAI
+
+> Note: The public dashboard is deployed on Render. The current Ollama model runs locally, so online AI route planning requires a remotely configured LLM provider.
+
 ## 1. Project Overview
 
-Vavatek AI is an autonomous 3D drone navigation agent designed to find safe routes between a starting point and a destination while avoiding obstacles.
+Vavatek AI is an autonomous 3D navigation agent designed to find safe and efficient routes between a starting point and a destination while avoiding obstacles.
 
-The system uses an LLM to understand natural-language navigation requests and deterministic Python tools for route generation, geometric calculations, route validation, and route selection.
+The system uses a Large Language Model (LLM) to understand natural-language navigation requests and Python-based tools for route generation, geometric calculations, route validation, and route selection.
+
+It also provides an interactive 3D web dashboard to visualize obstacles, navigation paths, starting points, and destinations.
 
 ## 2. Key Features
 
-- 3D route generation and obstacle avoidance.
-- Segment-based obstacle clearance validation.
-- Maximum altitude and travel distance checks.
-- Generation of up to three distinct valid routes.
+- Autonomous 3D route planning.
+- Intelligent obstacle avoidance.
+- Interactive 3D visualization.
+- Route rotation, zooming, and scene exploration.
 - Shortest-route and maximum-clearance preferences.
-- LLM integration using Ollama or an OpenAI-compatible API.
+- Maximum altitude and distance constraints.
+- Generation of up to three valid routes.
+- LLM-based natural-language request understanding.
 - Session-based scene updates and replanning.
-- JSON output files and planning logs.
-- Automated tests using Pytest.
+- JSON output and planning logs.
+- Automated testing using Pytest.
 
 ## 3. Project Architecture
 
-```text
-User Request
-     |
-     v
-Planner Agent
-     |
-     v
-LLM Client
-(Understands route preference)
-     |
-     v
-Route Generator
-     |
-     v
-Route Validator
-     |
-     v
-Route Selector
-     |
-     v
-JSON Result + Planning Logs
-```
+User Request → Planner Agent → LLM Client → Route Generator → Route Validator → Route Selector → JSON Result
 
-## 4. Project Structure
+The web dashboard communicates with the Flask backend to generate and visualize navigation plans.
+
+## 4. Technologies Used
+
+- Python
+- Flask
+- Three.js
+- Ollama
+- Llama 3.2 (1B)
+- OpenAI-compatible API
+- Pytest
+- JSON and JSON Schema
+- 3D Geometry and Path Planning
+- Git and GitHub
+- Render
+
+## 5. Project Structure
 
 ```text
 VavatekAI/
@@ -56,12 +67,13 @@ VavatekAI/
 │   ├── route_generator.py
 │   ├── route_selector.py
 │   └── scene_loader.py
-├── tests/
 ├── datasets/
 ├── examples/
+├── tests/
 ├── schema/
 ├── results/
 ├── logs/
+├── app.py
 ├── run.py
 ├── main.py
 ├── requirements.txt
@@ -69,25 +81,16 @@ VavatekAI/
 └── README.md
 ```
 
-## 5. Technologies Used
+## 6. Installation
 
-- Python
-- Ollama
-- Llama 3.2 (1B)
-- OpenAI-compatible API client
-- Pytest
-- JSON and JSON Schema
-- 3D Geometry and Path Planning
+Clone the repository:
 
-## 6. Requirements
+```bash
+git clone https://github.com/bhumii1007/VavatekAI.git
+cd VavatekAI
+```
 
-- Python 3.10 or above
-- pip
-- Ollama (for local LLM execution)
-
-## 7. Installation
-
-Install the required Python packages:
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -99,54 +102,55 @@ For local LLM execution, install Ollama and download the model:
 ollama pull llama3.2:1b
 ```
 
-Start Ollama before running the project.
+Configure the environment using `.env.example`.
 
-## 8. Configuration
+## 7. Run the Web Dashboard
 
-The `.env.example` file contains the LLM configuration template.
+Start the Flask application:
 
-```env
-LLM_PROVIDER=ollama
-LLM_MODEL=llama3.2:1b
-LLM_BASE_URL=http://localhost:11434/v1
-OPENAI_API_KEY=
+```bash
+python app.py
 ```
 
-For local execution, use Ollama.
+Open your browser:
 
-For OpenAI-compatible execution, configure the provider, model, base URL, and API key using environment variables.
+```text
+http://127.0.0.1:5000
+```
 
-Never upload API keys to GitHub.
+Select a scene, choose a route preference, and generate a navigation plan.
 
-## 9. Running the Project
+The 3D dashboard displays obstacles, routes, start and goal positions.
 
-Run Case A:
+## 8. Run the Navigation Agent
+
+Case A:
 
 ```bash
 python run.py --scene datasets/case_a.json --request "Find the shortest safe route" --out results/result_A.json
 ```
 
-Run Case B:
+Case B:
 
 ```bash
 python run.py --scene datasets/case_b.json --request "Find the shortest safe route" --out results/result_B.json
 ```
 
-Find the route with greatest clearance:
+Maximum clearance:
 
 ```bash
 python run.py --scene datasets/case_b.json --request "Find the route with greatest clearance" --out results/result_B_clearance.json
 ```
 
-Run Case C:
+Case C:
 
 ```bash
 python run.py --scene datasets/case_c.json --request "Find a safe route" --out results/result_C.json
 ```
 
-## 10. Session-Based Replanning
+## 9. Session-Based Replanning
 
-The project supports saving scene state using the `--session` argument.
+The system supports session-based scene updates and navigation replanning using the `--session` argument.
 
 Example:
 
@@ -154,72 +158,42 @@ Example:
 python run.py --scene datasets/case_a.json --request "Find the shortest safe route" --out results/result_A.json --session session.json
 ```
 
-Update obstacles and altitude:
+## 10. Automated Testing
 
-```bash
-python run.py --scene datasets/case_a.json --request "Use case B obstacles and limit altitude to 4 m" --out results/result_B.json --session session.json
-```
-
-Change route preference:
-
-```bash
-python run.py --scene datasets/case_a.json --request "Now find the route with greatest clearance among feasible routes" --out results/result_B_clearance.json --session session.json
-```
-
-The session file preserves the updated scene constraints between these requests.
-
-## 11. Automated Testing
-
-Run the complete test suite:
+Run the test suite:
 
 ```bash
 python -m pytest -v
 ```
 
-The test suite covers:
+**Latest test result: 12 tests passed.**
 
-- LLM mock response handling.
-- Invalid and malformed LLM responses.
-- Invalid route rejection.
-- Simulated tool failure.
-- 3D obstacle distance calculation.
-- Case A and Case B route generation.
-- Case C infeasibility detection.
-- Malformed scene input.
-- Missing required scene fields.
-- JSON result schema validation.
+Tests cover:
+- LLM response handling.
+- Invalid and malformed responses.
+- Route validation.
+- Geometry and obstacle distance.
+- Case A, Case B, and Case C.
+- Scene input validation.
+- JSON schema validation.
 
-**Latest test result:** 12 tests passed.
+## 11. Deployment
 
-## 12. Output Files
+The Flask web application is deployed using Render.
 
-The generated results are stored in the `results/` directory.
+Live URL: https://vavatekai.onrender.com
 
-| File | Description |
-|---|---|
-| `result_A.json` | Case A route results |
-| `result_B.json` | Case B route results |
-| `result_B_clearance.json` | Case B maximum-clearance results |
-| `result_C.json` | Case C infeasibility result |
+Source code is maintained on GitHub.
 
-Planning events are recorded in `logs/planning.log`.
+## 12. Future Improvements
 
-## 13. Assumptions and Limitations
+- Remote LLM integration for fully online planning.
+- Real-time obstacle detection.
+- Drone sensor integration.
+- Advanced path optimization.
+- Dynamic 3D environment updates.
+- Improved route-planning algorithms.
 
-- The navigation environment is represented using 3D coordinates and axis-aligned obstacle boxes.
-- Route generation and validation are performed using deterministic Python code.
-- The LLM currently interprets the route preference, while geometric calculations remain deterministic.
-- The route generator uses a coordinate-based graph search.
-- The current implementation does not yet provide a complete 12-attempt retry and recovery workflow.
-- Dynamic obstacles and real-time drone sensor integration are outside the current implementation.
+---
 
-## 14. Expected Result
-
-The system returns a structured JSON response containing the scene ID, request, planning status, applied constraints, selected routes, route metrics, recommendation, and explanation.
-
-Possible planning statuses include:
-
-- `ok` – Three valid routes found.
-- `partial` – One or two valid routes found.
-- `infeasible` – A proven obstruction prevents a safe route.
-- `not_found` – No route found within the search process.
+**Vavatek AI – Autonomous 3D Navigation Agent**
