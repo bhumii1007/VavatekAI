@@ -1,5 +1,6 @@
 flask
+gunicorn
 openai
 python-dotenv
 pytest
-jsonschema
+jsonschemagit 
