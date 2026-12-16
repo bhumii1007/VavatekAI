@@ -1,0 +1,572 @@
+{"timestamp": "2026-12-17T00:25:40.241850", "event": "planning_started", "details": {"request": "Find the shortest safe route", "scene_id": "A", "preference": "shortest"}}
+{"timestamp": "2026-12-17T00:25:40.242772", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "scene_id": "A"}}
+{"timestamp": "2026-12-17T00:25:40.823517", "event": "planning_result", "details": {"routes_found": 3, "routes": [{"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [9, 2.5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 7.5, 2], [3.5, 7.5, 2], [6.5, 7.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}]}}
+{"timestamp": "2026-12-17T00:25:40.831165", "event": "planning_completed", "details": {"status": "ok", "routes_found": 3, "output_file": "results/result_A.json"}}
+{"timestamp": "2026-12-17T00:27:56.599996", "event": "request_understood", "details": {"preference": "clearance", "source": "llm"}}
+{"timestamp": "2026-12-17T00:27:56.612767", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:27:56.613432", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:27:56.613902", "event": "route_generation_completed", "details": {"candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:27:56.614427", "event": "route_validation", "details": {"route_id": "route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:27:56.614877", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 1, "valid_routes": 0, "rejected_routes": 1, "selected_routes": 0, "recommended_route": null}}
+{"timestamp": "2026-12-17T00:27:56.621156", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:27:56.622438", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:27:56.631208", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:27:56.631786", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:27:57.057322", "event": "route_generation_completed", "details": {"candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:27:57.058134", "event": "route_validation", "details": {"route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:27:57.058763", "event": "route_validation", "details": {"route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:27:57.059322", "event": "route_validation", "details": {"route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:27:57.059722", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 3, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3, "recommended_route": {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}}}
+{"timestamp": "2026-12-17T00:27:57.062555", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:27:57.063065", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T00:27:57.396354", "event": "route_generation_completed", "details": {"candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:27:57.397332", "event": "route_validation", "details": {"route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:27:57.398219", "event": "route_validation", "details": {"route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:27:57.399053", "event": "route_validation", "details": {"route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:27:57.399608", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 3, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3, "recommended_route": {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}}}
+{"timestamp": "2026-12-17T00:27:57.404956", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:27:57.405849", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:27:57.465279", "event": "route_generation_completed", "details": {"candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:27:57.465969", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 0, "valid_routes": 0, "rejected_routes": 0, "selected_routes": 0, "recommended_route": null}}
+{"timestamp": "2026-12-17T00:40:50.441963", "event": "planning_started", "details": {"request": "Find the shortest safe route", "scene_id": "A", "preference": "shortest"}}
+{"timestamp": "2026-12-17T00:40:50.510765", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "A"}}
+{"timestamp": "2026-12-17T00:41:35.026240", "event": "planning_error", "details": {"error": "Expecting value: line 1 column 1 (char 0)"}}
+{"timestamp": "2026-12-17T00:44:36.520108", "event": "planning_started", "details": {"request": "Find the shortest safe route", "scene_id": "A", "preference": "shortest"}}
+{"timestamp": "2026-12-17T00:44:36.574116", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "A"}}
+{"timestamp": "2026-12-17T00:44:41.602247", "event": "request_understood", "details": {"preference": "shortest", "source": "llm"}}
+{"timestamp": "2026-12-17T00:44:41.602983", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:44:42.056135", "event": "route_generation_completed", "details": {"candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:44:42.057456", "event": "route_validation", "details": {"route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:44:42.058953", "event": "route_validation", "details": {"route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:44:42.060221", "event": "route_validation", "details": {"route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:44:42.061450", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 3, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:44:42.061987", "event": "planning_result", "details": {"routes_found": 3, "routes": [{"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [9, 2.5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 7.5, 2], [3.5, 7.5, 2], [6.5, 7.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}]}}
+{"timestamp": "2026-12-17T00:44:42.065123", "event": "planning_completed", "details": {"status": "ok", "routes_found": 3, "output_file": "results/result_A.json"}}
+{"timestamp": "2026-12-17T00:45:15.732997", "event": "request_understood", "details": {"preference": "clearance", "source": "llm"}}
+{"timestamp": "2026-12-17T00:45:15.740229", "event": "llm_invalid_response", "details": {"response": "invalid json"}}
+{"timestamp": "2026-12-17T00:45:15.743012", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:45:15.743529", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:45:15.744002", "event": "route_generation_completed", "details": {"candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:45:15.744629", "event": "route_validation", "details": {"route_id": "route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:45:15.748486", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 1, "valid_routes": 0, "rejected_routes": 1, "selected_routes": 0}}
+{"timestamp": "2026-12-17T00:45:15.751464", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:45:15.751985", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:45:15.758904", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:45:15.759511", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:45:16.022565", "event": "route_generation_completed", "details": {"candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:45:16.023435", "event": "route_validation", "details": {"route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:45:16.024087", "event": "route_validation", "details": {"route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:45:16.024680", "event": "route_validation", "details": {"route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:45:16.025087", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 3, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:45:16.028430", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:45:16.029290", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T00:45:16.303034", "event": "route_generation_completed", "details": {"candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:45:16.303913", "event": "route_validation", "details": {"route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:45:16.304598", "event": "route_validation", "details": {"route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:45:16.305223", "event": "route_validation", "details": {"route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:45:16.305621", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 3, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:45:16.310140", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:45:16.310693", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:45:16.363296", "event": "route_generation_completed", "details": {"candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:45:16.363994", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 0, "valid_routes": 0, "rejected_routes": 0, "selected_routes": 0}}
+{"timestamp": "2026-12-17T00:46:20.204932", "event": "planning_started", "details": {"request": "Find a safe route", "scene_id": "C", "preference": "shortest"}}
+{"timestamp": "2026-12-17T00:46:20.264275", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "C"}}
+{"timestamp": "2026-12-17T00:46:24.727948", "event": "request_understood", "details": {"preference": "shortest", "source": "llm"}}
+{"timestamp": "2026-12-17T00:46:24.728739", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:46:24.777248", "event": "route_generation_completed", "details": {"candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:46:24.777933", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 0, "valid_routes": 0, "rejected_routes": 0, "selected_routes": 0}}
+{"timestamp": "2026-12-17T00:46:24.778419", "event": "planning_result", "details": {"routes_found": 0, "routes": []}}
+{"timestamp": "2026-12-17T00:46:24.779684", "event": "planning_completed", "details": {"status": "infeasible", "routes_found": 0, "output_file": "results/result_C.json"}}
+{"timestamp": "2026-12-17T00:46:55.460629", "event": "planning_started", "details": {"request": "Find the route with greatest clearance", "scene_id": "B", "preference": "clearance"}}
+{"timestamp": "2026-12-17T00:46:55.512838", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "B"}}
+{"timestamp": "2026-12-17T00:46:59.385962", "event": "request_understood", "details": {"preference": "shortest", "source": "llm"}}
+{"timestamp": "2026-12-17T00:46:59.387152", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T00:46:59.807199", "event": "route_generation_completed", "details": {"candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:46:59.808983", "event": "route_validation", "details": {"route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:46:59.810460", "event": "route_validation", "details": {"route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:46:59.812077", "event": "route_validation", "details": {"route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:46:59.813252", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 3, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:46:59.814113", "event": "planning_result", "details": {"routes_found": 3, "routes": [{"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [9, 2.5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 7.5, 2], [3.5, 7.5, 2], [6.5, 7.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}]}}
+{"timestamp": "2026-12-17T00:46:59.819854", "event": "planning_completed", "details": {"status": "ok", "routes_found": 3, "output_file": "results/result_B_clearance.json"}}
+{"timestamp": "2026-12-17T00:52:37.814047", "event": "request_understood", "details": {"preference": "clearance", "source": "llm"}}
+{"timestamp": "2026-12-17T00:52:37.824320", "event": "llm_invalid_response", "details": {"response": "invalid json"}}
+{"timestamp": "2026-12-17T00:52:37.827661", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:52:37.830560", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:52:37.831384", "event": "route_generation_completed", "details": {"candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:52:37.832190", "event": "route_validation", "details": {"route_id": "route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:52:37.832764", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 1, "valid_routes": 0, "rejected_routes": 1, "selected_routes": 0}}
+{"timestamp": "2026-12-17T00:52:37.836421", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:52:37.837509", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:52:37.846092", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:52:37.846727", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:52:38.229834", "event": "route_generation_completed", "details": {"candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:52:38.230684", "event": "route_validation", "details": {"route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:52:38.231340", "event": "route_validation", "details": {"route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:52:38.232173", "event": "route_validation", "details": {"route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:52:38.232683", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 3, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:52:38.235890", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:52:38.236470", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T00:52:38.520738", "event": "route_generation_completed", "details": {"candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:52:38.521754", "event": "route_validation", "details": {"route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:52:38.522690", "event": "route_validation", "details": {"route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:52:38.523434", "event": "route_validation", "details": {"route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:52:38.523973", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 3, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:52:38.526634", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:52:38.527357", "event": "route_generation_started", "details": {"start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:52:38.572043", "event": "route_generation_completed", "details": {"candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:52:38.572649", "event": "decision_summary", "details": {"preference": "shortest", "candidates_generated": 0, "valid_routes": 0, "rejected_routes": 0, "selected_routes": 0}}
+{"timestamp": "2026-12-17T00:59:08.444100", "event": "request_understood", "details": {"preference": "clearance", "source": "llm"}}
+{"timestamp": "2026-12-17T00:59:08.450504", "event": "llm_invalid_response", "details": {"response": "invalid json"}}
+{"timestamp": "2026-12-17T00:59:08.453457", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:59:08.454220", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.455025", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.456220", "event": "route_validation", "details": {"attempt": 1, "route_id": "attempt_1_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.457690", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.458421", "event": "route_generation_started", "details": {"attempt": 2, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.459015", "event": "route_generation_completed", "details": {"attempt": 2, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.459586", "event": "route_validation", "details": {"attempt": 2, "route_id": "attempt_2_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.460059", "event": "attempt_completed", "details": {"attempt": 2, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.460483", "event": "route_generation_started", "details": {"attempt": 3, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.460921", "event": "route_generation_completed", "details": {"attempt": 3, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.461657", "event": "route_validation", "details": {"attempt": 3, "route_id": "attempt_3_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.462239", "event": "attempt_completed", "details": {"attempt": 3, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.462710", "event": "route_generation_started", "details": {"attempt": 4, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.463343", "event": "route_generation_completed", "details": {"attempt": 4, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.465432", "event": "route_validation", "details": {"attempt": 4, "route_id": "attempt_4_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.467142", "event": "attempt_completed", "details": {"attempt": 4, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.467779", "event": "route_generation_started", "details": {"attempt": 5, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.468353", "event": "route_generation_completed", "details": {"attempt": 5, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.468948", "event": "route_validation", "details": {"attempt": 5, "route_id": "attempt_5_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.469501", "event": "attempt_completed", "details": {"attempt": 5, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.470157", "event": "route_generation_started", "details": {"attempt": 6, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.470579", "event": "route_generation_completed", "details": {"attempt": 6, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.471041", "event": "route_validation", "details": {"attempt": 6, "route_id": "attempt_6_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.471662", "event": "attempt_completed", "details": {"attempt": 6, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.472403", "event": "route_generation_started", "details": {"attempt": 7, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.473391", "event": "route_generation_completed", "details": {"attempt": 7, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.474677", "event": "route_validation", "details": {"attempt": 7, "route_id": "attempt_7_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.475422", "event": "attempt_completed", "details": {"attempt": 7, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.476285", "event": "route_generation_started", "details": {"attempt": 8, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.476920", "event": "route_generation_completed", "details": {"attempt": 8, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.477749", "event": "route_validation", "details": {"attempt": 8, "route_id": "attempt_8_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.478359", "event": "attempt_completed", "details": {"attempt": 8, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.478834", "event": "route_generation_started", "details": {"attempt": 9, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.479374", "event": "route_generation_completed", "details": {"attempt": 9, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.479869", "event": "route_validation", "details": {"attempt": 9, "route_id": "attempt_9_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.480405", "event": "attempt_completed", "details": {"attempt": 9, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.482655", "event": "route_generation_started", "details": {"attempt": 10, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.484107", "event": "route_generation_completed", "details": {"attempt": 10, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.484766", "event": "route_validation", "details": {"attempt": 10, "route_id": "attempt_10_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.485303", "event": "attempt_completed", "details": {"attempt": 10, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.485753", "event": "route_generation_started", "details": {"attempt": 11, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.486161", "event": "route_generation_completed", "details": {"attempt": 11, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.486614", "event": "route_validation", "details": {"attempt": 11, "route_id": "attempt_11_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.486997", "event": "attempt_completed", "details": {"attempt": 11, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.487377", "event": "route_generation_started", "details": {"attempt": 12, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.487739", "event": "route_generation_completed", "details": {"attempt": 12, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T00:59:08.488925", "event": "route_validation", "details": {"attempt": 12, "route_id": "attempt_12_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T00:59:08.490162", "event": "attempt_completed", "details": {"attempt": 12, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:08.490883", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 12, "valid_routes": 0, "rejected_routes": 12, "selected_routes": 0}}
+{"timestamp": "2026-12-17T00:59:08.494575", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:59:08.495112", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.495565", "event": "tool_retry", "details": {"attempt": 1, "retry": 1, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T00:59:08.496527", "event": "tool_retry", "details": {"attempt": 1, "retry": 2, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T00:59:08.497594", "event": "tool_retry", "details": {"attempt": 1, "retry": 3, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T00:59:08.498572", "event": "tool_retry", "details": {"attempt": 1, "retry": 4, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T00:59:08.500181", "event": "tool_failure", "details": {"attempt": 1, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T00:59:08.506389", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:59:08.507323", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:08.911300", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:59:08.912097", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:08.912817", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:08.913589", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:08.914300", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T00:59:08.914861", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:59:08.917786", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:59:08.918380", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T00:59:09.199821", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:59:09.200893", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:09.201727", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:09.203125", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:09.204311", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T00:59:09.205317", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:59:09.209269", "event": "request_understood", "details": {"preference": "shortest", "source": "default"}}
+{"timestamp": "2026-12-17T00:59:09.209800", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.260390", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.261192", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.261785", "event": "route_generation_started", "details": {"attempt": 2, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.305623", "event": "route_generation_completed", "details": {"attempt": 2, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.306989", "event": "attempt_completed", "details": {"attempt": 2, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.308087", "event": "route_generation_started", "details": {"attempt": 3, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.352545", "event": "route_generation_completed", "details": {"attempt": 3, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.353210", "event": "attempt_completed", "details": {"attempt": 3, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.353820", "event": "route_generation_started", "details": {"attempt": 4, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.393135", "event": "route_generation_completed", "details": {"attempt": 4, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.393700", "event": "attempt_completed", "details": {"attempt": 4, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.394222", "event": "route_generation_started", "details": {"attempt": 5, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.436524", "event": "route_generation_completed", "details": {"attempt": 5, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.437441", "event": "attempt_completed", "details": {"attempt": 5, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.438463", "event": "route_generation_started", "details": {"attempt": 6, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.491728", "event": "route_generation_completed", "details": {"attempt": 6, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.492383", "event": "attempt_completed", "details": {"attempt": 6, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.492903", "event": "route_generation_started", "details": {"attempt": 7, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.557224", "event": "route_generation_completed", "details": {"attempt": 7, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.558414", "event": "attempt_completed", "details": {"attempt": 7, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.559459", "event": "route_generation_started", "details": {"attempt": 8, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.616730", "event": "route_generation_completed", "details": {"attempt": 8, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.617703", "event": "attempt_completed", "details": {"attempt": 8, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.618418", "event": "route_generation_started", "details": {"attempt": 9, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.685715", "event": "route_generation_completed", "details": {"attempt": 9, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.686426", "event": "attempt_completed", "details": {"attempt": 9, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.687353", "event": "route_generation_started", "details": {"attempt": 10, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.738627", "event": "route_generation_completed", "details": {"attempt": 10, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.739466", "event": "attempt_completed", "details": {"attempt": 10, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.740101", "event": "route_generation_started", "details": {"attempt": 11, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.805354", "event": "route_generation_completed", "details": {"attempt": 11, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.807256", "event": "attempt_completed", "details": {"attempt": 11, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.808763", "event": "route_generation_started", "details": {"attempt": 12, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:09.893280", "event": "route_generation_completed", "details": {"attempt": 12, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T00:59:09.894226", "event": "attempt_completed", "details": {"attempt": 12, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T00:59:09.894793", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 12, "valid_routes": 0, "rejected_routes": 0, "selected_routes": 0}}
+{"timestamp": "2026-12-17T00:59:44.945026", "event": "planning_started", "details": {"request": "Find the shortest safe route", "scene_id": "A", "preference": "shortest"}}
+{"timestamp": "2026-12-17T00:59:45.018506", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "A"}}
+{"timestamp": "2026-12-17T00:59:53.553976", "event": "request_understood", "details": {"preference": "shortest", "source": "llm"}}
+{"timestamp": "2026-12-17T00:59:53.554905", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T00:59:53.932807", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T00:59:53.933903", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:53.934666", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:53.935325", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T00:59:53.935847", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T00:59:53.936367", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T00:59:53.936848", "event": "planning_result", "details": {"routes_found": 3, "attempts": 1, "routes": [{"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [9, 2.5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 7.5, 2], [3.5, 7.5, 2], [6.5, 7.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}]}}
+{"timestamp": "2026-12-17T00:59:53.938547", "event": "planning_completed", "details": {"status": "ok", "routes_found": 3, "attempts": 1, "output_file": "results/result_A.json"}}
+{"timestamp": "2026-12-17T01:02:39.108479", "event": "request_understood", "details": {"constraints": {"preference": "clearance", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T01:02:39.121446", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:02:39.122792", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.123970", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.125017", "event": "route_validation", "details": {"attempt": 1, "route_id": "attempt_1_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.125888", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.126491", "event": "route_generation_started", "details": {"attempt": 2, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.127235", "event": "route_generation_completed", "details": {"attempt": 2, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.132939", "event": "route_validation", "details": {"attempt": 2, "route_id": "attempt_2_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.134500", "event": "attempt_completed", "details": {"attempt": 2, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.135542", "event": "route_generation_started", "details": {"attempt": 3, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.136672", "event": "route_generation_completed", "details": {"attempt": 3, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.137819", "event": "route_validation", "details": {"attempt": 3, "route_id": "attempt_3_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.138673", "event": "attempt_completed", "details": {"attempt": 3, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.139463", "event": "route_generation_started", "details": {"attempt": 4, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.140198", "event": "route_generation_completed", "details": {"attempt": 4, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.141036", "event": "route_validation", "details": {"attempt": 4, "route_id": "attempt_4_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.141867", "event": "attempt_completed", "details": {"attempt": 4, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.142580", "event": "route_generation_started", "details": {"attempt": 5, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.143251", "event": "route_generation_completed", "details": {"attempt": 5, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.144104", "event": "route_validation", "details": {"attempt": 5, "route_id": "attempt_5_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.144894", "event": "attempt_completed", "details": {"attempt": 5, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.147372", "event": "route_generation_started", "details": {"attempt": 6, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.149938", "event": "route_generation_completed", "details": {"attempt": 6, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.152279", "event": "route_validation", "details": {"attempt": 6, "route_id": "attempt_6_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.153402", "event": "attempt_completed", "details": {"attempt": 6, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.154219", "event": "route_generation_started", "details": {"attempt": 7, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.154909", "event": "route_generation_completed", "details": {"attempt": 7, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.156360", "event": "route_validation", "details": {"attempt": 7, "route_id": "attempt_7_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.157041", "event": "attempt_completed", "details": {"attempt": 7, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.157646", "event": "route_generation_started", "details": {"attempt": 8, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.158203", "event": "route_generation_completed", "details": {"attempt": 8, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.158873", "event": "route_validation", "details": {"attempt": 8, "route_id": "attempt_8_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.162421", "event": "attempt_completed", "details": {"attempt": 8, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.163504", "event": "route_generation_started", "details": {"attempt": 9, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.164107", "event": "route_generation_completed", "details": {"attempt": 9, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.164692", "event": "route_validation", "details": {"attempt": 9, "route_id": "attempt_9_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.165515", "event": "attempt_completed", "details": {"attempt": 9, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.167084", "event": "route_generation_started", "details": {"attempt": 10, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.168040", "event": "route_generation_completed", "details": {"attempt": 10, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.171334", "event": "route_validation", "details": {"attempt": 10, "route_id": "attempt_10_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.172372", "event": "attempt_completed", "details": {"attempt": 10, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.173223", "event": "route_generation_started", "details": {"attempt": 11, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.173831", "event": "route_generation_completed", "details": {"attempt": 11, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.174459", "event": "route_validation", "details": {"attempt": 11, "route_id": "attempt_11_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.175125", "event": "attempt_completed", "details": {"attempt": 11, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.175762", "event": "route_generation_started", "details": {"attempt": 12, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.176545", "event": "route_generation_completed", "details": {"attempt": 12, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:02:39.177390", "event": "route_validation", "details": {"attempt": 12, "route_id": "attempt_12_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:02:39.178038", "event": "attempt_completed", "details": {"attempt": 12, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:39.178594", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 12, "valid_routes": 0, "rejected_routes": 12, "selected_routes": 0}}
+{"timestamp": "2026-12-17T01:02:39.185338", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:02:39.186263", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.187000", "event": "tool_retry", "details": {"attempt": 1, "retry": 1, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:02:39.187685", "event": "tool_retry", "details": {"attempt": 1, "retry": 2, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:02:39.188215", "event": "tool_retry", "details": {"attempt": 1, "retry": 3, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:02:39.188788", "event": "tool_retry", "details": {"attempt": 1, "retry": 4, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:02:39.189339", "event": "tool_failure", "details": {"attempt": 1, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:02:39.195055", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:02:39.195807", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:39.654585", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T01:02:39.655714", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:02:39.656428", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:02:39.657103", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:02:39.657655", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T01:02:39.658232", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T01:02:39.662787", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:02:39.663378", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T01:02:40.014208", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T01:02:40.015734", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:02:40.016782", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:02:40.017940", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:02:40.018990", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T01:02:40.020237", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T01:02:40.024496", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:02:40.025156", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.103302", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.104653", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.105486", "event": "route_generation_started", "details": {"attempt": 2, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.181079", "event": "route_generation_completed", "details": {"attempt": 2, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.182462", "event": "attempt_completed", "details": {"attempt": 2, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.183643", "event": "route_generation_started", "details": {"attempt": 3, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.227194", "event": "route_generation_completed", "details": {"attempt": 3, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.228269", "event": "attempt_completed", "details": {"attempt": 3, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.228970", "event": "route_generation_started", "details": {"attempt": 4, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.304912", "event": "route_generation_completed", "details": {"attempt": 4, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.305754", "event": "attempt_completed", "details": {"attempt": 4, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.306325", "event": "route_generation_started", "details": {"attempt": 5, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.364579", "event": "route_generation_completed", "details": {"attempt": 5, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.366033", "event": "attempt_completed", "details": {"attempt": 5, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.366863", "event": "route_generation_started", "details": {"attempt": 6, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.432299", "event": "route_generation_completed", "details": {"attempt": 6, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.433338", "event": "attempt_completed", "details": {"attempt": 6, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.433882", "event": "route_generation_started", "details": {"attempt": 7, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.486945", "event": "route_generation_completed", "details": {"attempt": 7, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.487598", "event": "attempt_completed", "details": {"attempt": 7, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.488051", "event": "route_generation_started", "details": {"attempt": 8, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.545565", "event": "route_generation_completed", "details": {"attempt": 8, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.546232", "event": "attempt_completed", "details": {"attempt": 8, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.547153", "event": "route_generation_started", "details": {"attempt": 9, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.605019", "event": "route_generation_completed", "details": {"attempt": 9, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.606302", "event": "attempt_completed", "details": {"attempt": 9, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.606855", "event": "route_generation_started", "details": {"attempt": 10, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.658352", "event": "route_generation_completed", "details": {"attempt": 10, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.659027", "event": "attempt_completed", "details": {"attempt": 10, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.659667", "event": "route_generation_started", "details": {"attempt": 11, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.708191", "event": "route_generation_completed", "details": {"attempt": 11, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.709266", "event": "attempt_completed", "details": {"attempt": 11, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.709795", "event": "route_generation_started", "details": {"attempt": 12, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:02:40.756237", "event": "route_generation_completed", "details": {"attempt": 12, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:02:40.757193", "event": "attempt_completed", "details": {"attempt": 12, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:02:40.757943", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 12, "valid_routes": 0, "rejected_routes": 0, "selected_routes": 0}}
+{"timestamp": "2026-12-17T01:02:55.926422", "event": "planning_started", "details": {"request": "Find the shortest safe route with maximum altitude 5m and maximum distance 20m", "scene_id": "A", "preference": "shortest"}}
+{"timestamp": "2026-12-17T01:02:55.986937", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "A"}}
+{"timestamp": "2026-12-17T01:03:02.808772", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T01:03:02.809549", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:03:03.163404", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T01:03:03.164520", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:03:03.165427", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:03:03.166243", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:03:03.166779", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T01:03:03.167288", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T01:03:03.167758", "event": "planning_result", "details": {"routes_found": 3, "attempts": 1, "routes": [{"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [9, 2.5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 7.5, 2], [3.5, 7.5, 2], [6.5, 7.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}]}}
+{"timestamp": "2026-12-17T01:03:03.169558", "event": "planning_completed", "details": {"status": "ok", "routes_found": 3, "attempts": 1, "output_file": "results/constraint_test.json"}}
+{"timestamp": "2026-12-17T01:12:55.091849", "event": "planning_started", "details": {"request": "Find the shortest safe route with maximum altitude 5m and maximum distance 20m", "scene_id": "A", "preference": "shortest"}}
+{"timestamp": "2026-12-17T01:12:55.216331", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "A"}}
+{"timestamp": "2026-12-17T01:13:06.190167", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T01:13:06.191443", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:13:06.529638", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T01:13:06.530939", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:13:06.531789", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:13:06.532674", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:13:06.533333", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T01:13:06.534046", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T01:13:06.534712", "event": "planning_result", "details": {"routes_found": 3, "attempts": 1, "routes": [{"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [9, 2.5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 7.5, 2], [3.5, 7.5, 2], [6.5, 7.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}]}}
+{"timestamp": "2026-12-17T01:13:06.537097", "event": "planning_completed", "details": {"status": "ok", "routes_found": 3, "attempts": 1, "output_file": "results/constraint_test2.json"}}
+{"timestamp": "2026-12-17T01:14:35.053853", "event": "planning_started", "details": {"request": "Use case B obstacles and limit altitude to 4m", "scene_id": "A", "preference": "shortest"}}
+{"timestamp": "2026-12-17T01:14:35.121741", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "A"}}
+{"timestamp": "2026-12-17T01:14:41.434784", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T01:14:41.435558", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T01:14:41.776441", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T01:14:41.777332", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:14:41.778030", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:14:41.778668", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:14:41.779083", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T01:14:41.779525", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T01:14:41.779933", "event": "planning_result", "details": {"routes_found": 3, "attempts": 1, "routes": [{"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [9, 2.5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 7.5, 2], [3.5, 7.5, 2], [6.5, 7.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}]}}
+{"timestamp": "2026-12-17T01:14:41.782560", "event": "planning_completed", "details": {"status": "ok", "routes_found": 3, "attempts": 1, "output_file": "results/result_B.json"}}
+{"timestamp": "2026-12-17T01:15:45.683769", "event": "planning_started", "details": {"request": "Now find the route with greatest clearance among feasible routes", "scene_id": "A", "preference": "clearance"}}
+{"timestamp": "2026-12-17T01:15:45.730476", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "A"}}
+{"timestamp": "2026-12-17T01:15:51.587434", "event": "request_understood", "details": {"constraints": {"preference": "clearance", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T01:15:51.588219", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T01:15:51.884507", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T01:15:51.885929", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:15:51.919224", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:15:51.920895", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:15:51.921573", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T01:15:51.922201", "event": "decision_summary", "details": {"preference": "clearance", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T01:15:51.922773", "event": "planning_result", "details": {"routes_found": 3, "attempts": 1, "routes": [{"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 2.5, 2], [3.5, 2.5, 2], [6.5, 2.5, 2], [9, 2.5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}, {"waypoints": [[1, 5, 2], [1, 7.5, 2], [3.5, 7.5, 2], [6.5, 7.5, 2], [6.5, 5, 2], [9, 5, 2]], "length_m": 13.0, "min_clearance_m": 0.5}]}}
+{"timestamp": "2026-12-17T01:15:51.924853", "event": "planning_completed", "details": {"status": "ok", "routes_found": 3, "attempts": 1, "output_file": "results/result_B_clearance.json"}}
+{"timestamp": "2026-12-17T01:16:15.532540", "event": "planning_started", "details": {"request": "Find the shortest safe route", "scene_id": "C", "preference": "shortest"}}
+{"timestamp": "2026-12-17T01:16:15.583990", "event": "planner_call", "details": {"tool": "PlannerAgent.plan_routes", "llm_provider": "ollama", "llm_model": "llama3.2:1b", "scene_id": "C"}}
+{"timestamp": "2026-12-17T01:16:21.270972", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T01:16:21.272005", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.343013", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.343816", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.344435", "event": "route_generation_started", "details": {"attempt": 2, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.389074", "event": "route_generation_completed", "details": {"attempt": 2, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.389828", "event": "attempt_completed", "details": {"attempt": 2, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.390464", "event": "route_generation_started", "details": {"attempt": 3, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.431101", "event": "route_generation_completed", "details": {"attempt": 3, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.431690", "event": "attempt_completed", "details": {"attempt": 3, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.432203", "event": "route_generation_started", "details": {"attempt": 4, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.508736", "event": "route_generation_completed", "details": {"attempt": 4, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.509928", "event": "attempt_completed", "details": {"attempt": 4, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.510877", "event": "route_generation_started", "details": {"attempt": 5, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.560105", "event": "route_generation_completed", "details": {"attempt": 5, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.560875", "event": "attempt_completed", "details": {"attempt": 5, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.561439", "event": "route_generation_started", "details": {"attempt": 6, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.612174", "event": "route_generation_completed", "details": {"attempt": 6, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.612722", "event": "attempt_completed", "details": {"attempt": 6, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.613182", "event": "route_generation_started", "details": {"attempt": 7, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.649105", "event": "route_generation_completed", "details": {"attempt": 7, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.649651", "event": "attempt_completed", "details": {"attempt": 7, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.650107", "event": "route_generation_started", "details": {"attempt": 8, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.691094", "event": "route_generation_completed", "details": {"attempt": 8, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.692061", "event": "attempt_completed", "details": {"attempt": 8, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.692930", "event": "route_generation_started", "details": {"attempt": 9, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.766804", "event": "route_generation_completed", "details": {"attempt": 9, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.767549", "event": "attempt_completed", "details": {"attempt": 9, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.768547", "event": "route_generation_started", "details": {"attempt": 10, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.830375", "event": "route_generation_completed", "details": {"attempt": 10, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.831007", "event": "attempt_completed", "details": {"attempt": 10, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.831495", "event": "route_generation_started", "details": {"attempt": 11, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.894505", "event": "route_generation_completed", "details": {"attempt": 11, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.895187", "event": "attempt_completed", "details": {"attempt": 11, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.895731", "event": "route_generation_started", "details": {"attempt": 12, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:21.932717", "event": "route_generation_completed", "details": {"attempt": 12, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.933289", "event": "attempt_completed", "details": {"attempt": 12, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:21.933773", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 12, "valid_routes": 0, "rejected_routes": 0, "selected_routes": 0}}
+{"timestamp": "2026-12-17T01:16:21.934217", "event": "planning_result", "details": {"routes_found": 0, "attempts": 12, "routes": []}}
+{"timestamp": "2026-12-17T01:16:21.935417", "event": "planning_completed", "details": {"status": "infeasible", "routes_found": 0, "attempts": 12, "output_file": "results/result_C.json"}}
+{"timestamp": "2026-12-17T01:16:42.930761", "event": "request_understood", "details": {"constraints": {"preference": "clearance", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T01:16:42.940834", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:16:42.941531", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.942757", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.943942", "event": "route_validation", "details": {"attempt": 1, "route_id": "attempt_1_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.944672", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.945347", "event": "route_generation_started", "details": {"attempt": 2, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.945987", "event": "route_generation_completed", "details": {"attempt": 2, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.946726", "event": "route_validation", "details": {"attempt": 2, "route_id": "attempt_2_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.947371", "event": "attempt_completed", "details": {"attempt": 2, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.948007", "event": "route_generation_started", "details": {"attempt": 3, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.948664", "event": "route_generation_completed", "details": {"attempt": 3, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.951491", "event": "route_validation", "details": {"attempt": 3, "route_id": "attempt_3_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.953125", "event": "attempt_completed", "details": {"attempt": 3, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.954842", "event": "route_generation_started", "details": {"attempt": 4, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.956504", "event": "route_generation_completed", "details": {"attempt": 4, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.957894", "event": "route_validation", "details": {"attempt": 4, "route_id": "attempt_4_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.958479", "event": "attempt_completed", "details": {"attempt": 4, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.958950", "event": "route_generation_started", "details": {"attempt": 5, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.959396", "event": "route_generation_completed", "details": {"attempt": 5, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.959854", "event": "route_validation", "details": {"attempt": 5, "route_id": "attempt_5_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.960249", "event": "attempt_completed", "details": {"attempt": 5, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.960770", "event": "route_generation_started", "details": {"attempt": 6, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.961231", "event": "route_generation_completed", "details": {"attempt": 6, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.961786", "event": "route_validation", "details": {"attempt": 6, "route_id": "attempt_6_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.962286", "event": "attempt_completed", "details": {"attempt": 6, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.962760", "event": "route_generation_started", "details": {"attempt": 7, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.963722", "event": "route_generation_completed", "details": {"attempt": 7, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.966432", "event": "route_validation", "details": {"attempt": 7, "route_id": "attempt_7_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.967636", "event": "attempt_completed", "details": {"attempt": 7, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.968174", "event": "route_generation_started", "details": {"attempt": 8, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.968801", "event": "route_generation_completed", "details": {"attempt": 8, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.969407", "event": "route_validation", "details": {"attempt": 8, "route_id": "attempt_8_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.970136", "event": "attempt_completed", "details": {"attempt": 8, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.971367", "event": "route_generation_started", "details": {"attempt": 9, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.972522", "event": "route_generation_completed", "details": {"attempt": 9, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.974108", "event": "route_validation", "details": {"attempt": 9, "route_id": "attempt_9_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.974916", "event": "attempt_completed", "details": {"attempt": 9, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.975415", "event": "route_generation_started", "details": {"attempt": 10, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.975864", "event": "route_generation_completed", "details": {"attempt": 10, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.976343", "event": "route_validation", "details": {"attempt": 10, "route_id": "attempt_10_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.976737", "event": "attempt_completed", "details": {"attempt": 10, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.977189", "event": "route_generation_started", "details": {"attempt": 11, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.977639", "event": "route_generation_completed", "details": {"attempt": 11, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.978167", "event": "route_validation", "details": {"attempt": 11, "route_id": "attempt_11_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.978600", "event": "attempt_completed", "details": {"attempt": 11, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.978979", "event": "route_generation_started", "details": {"attempt": 12, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.979366", "event": "route_generation_completed", "details": {"attempt": 12, "candidate_routes": 1}}
+{"timestamp": "2026-12-17T01:16:42.979785", "event": "route_validation", "details": {"attempt": 12, "route_id": "attempt_12_route_1", "status": "invalid", "errors": ["Obstacle clearance violation"]}}
+{"timestamp": "2026-12-17T01:16:42.980193", "event": "attempt_completed", "details": {"attempt": 12, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:42.980594", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 12, "valid_routes": 0, "rejected_routes": 12, "selected_routes": 0}}
+{"timestamp": "2026-12-17T01:16:42.983301", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:16:42.984233", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:42.984819", "event": "tool_retry", "details": {"attempt": 1, "retry": 1, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:16:42.985523", "event": "tool_retry", "details": {"attempt": 1, "retry": 2, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:16:42.986090", "event": "tool_retry", "details": {"attempt": 1, "retry": 3, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:16:42.987460", "event": "tool_retry", "details": {"attempt": 1, "retry": 4, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:16:42.988683", "event": "tool_failure", "details": {"attempt": 1, "error": "Simulated tool failure"}}
+{"timestamp": "2026-12-17T01:16:42.993817", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:16:42.994444", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:43.374134", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T01:16:43.375721", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:16:43.376604", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:16:43.377213", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:16:43.377623", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T01:16:43.378030", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T01:16:43.381455", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:16:43.382259", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T01:16:43.879452", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T01:16:43.881949", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:16:43.884539", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:16:43.887177", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T01:16:43.888447", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T01:16:43.889489", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T01:16:43.897011", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "default"}}
+{"timestamp": "2026-12-17T01:16:43.898883", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.021840", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.024092", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.025711", "event": "route_generation_started", "details": {"attempt": 2, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.140451", "event": "route_generation_completed", "details": {"attempt": 2, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.141095", "event": "attempt_completed", "details": {"attempt": 2, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.141541", "event": "route_generation_started", "details": {"attempt": 3, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.204257", "event": "route_generation_completed", "details": {"attempt": 3, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.205375", "event": "attempt_completed", "details": {"attempt": 3, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.206499", "event": "route_generation_started", "details": {"attempt": 4, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.273445", "event": "route_generation_completed", "details": {"attempt": 4, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.274623", "event": "attempt_completed", "details": {"attempt": 4, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.275365", "event": "route_generation_started", "details": {"attempt": 5, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.349810", "event": "route_generation_completed", "details": {"attempt": 5, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.350867", "event": "attempt_completed", "details": {"attempt": 5, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.352123", "event": "route_generation_started", "details": {"attempt": 6, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.440390", "event": "route_generation_completed", "details": {"attempt": 6, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.441075", "event": "attempt_completed", "details": {"attempt": 6, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.441615", "event": "route_generation_started", "details": {"attempt": 7, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.513961", "event": "route_generation_completed", "details": {"attempt": 7, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.514605", "event": "attempt_completed", "details": {"attempt": 7, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.515197", "event": "route_generation_started", "details": {"attempt": 8, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.595200", "event": "route_generation_completed", "details": {"attempt": 8, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.596884", "event": "attempt_completed", "details": {"attempt": 8, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.598010", "event": "route_generation_started", "details": {"attempt": 9, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.666693", "event": "route_generation_completed", "details": {"attempt": 9, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.667906", "event": "attempt_completed", "details": {"attempt": 9, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.669922", "event": "route_generation_started", "details": {"attempt": 10, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.761825", "event": "route_generation_completed", "details": {"attempt": 10, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.762936", "event": "attempt_completed", "details": {"attempt": 10, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.764410", "event": "route_generation_started", "details": {"attempt": 11, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.859688", "event": "route_generation_completed", "details": {"attempt": 11, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.861946", "event": "attempt_completed", "details": {"attempt": 11, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.863263", "event": "route_generation_started", "details": {"attempt": 12, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T01:16:44.930698", "event": "route_generation_completed", "details": {"attempt": 12, "candidate_routes": 0}}
+{"timestamp": "2026-12-17T01:16:44.931648", "event": "attempt_completed", "details": {"attempt": 12, "valid_routes_found": 0}}
+{"timestamp": "2026-12-17T01:16:44.932215", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 12, "valid_routes": 0, "rejected_routes": 0, "selected_routes": 0}}
+{"timestamp": "2026-12-17T03:57:22.911736", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T03:57:22.914377", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 2}}
+{"timestamp": "2026-12-17T03:57:23.367933", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T03:57:23.370675", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T03:57:23.374725", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T03:57:23.379062", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T03:57:23.383049", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T03:57:23.390447", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}
+{"timestamp": "2026-12-17T03:59:37.604990", "event": "request_understood", "details": {"constraints": {"preference": "shortest", "max_altitude": null, "max_distance": null}, "source": "llm"}}
+{"timestamp": "2026-12-17T03:59:37.606478", "event": "route_generation_started", "details": {"attempt": 1, "start": [1, 5, 2], "goal": [9, 5, 2], "obstacle_count": 1}}
+{"timestamp": "2026-12-17T03:59:38.441946", "event": "route_generation_completed", "details": {"attempt": 1, "candidate_routes": 3}}
+{"timestamp": "2026-12-17T03:59:38.448057", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_1", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T03:59:38.451075", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_2", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T03:59:38.453846", "event": "route_validation", "details": {"attempt": 1, "route_id": "route_3", "status": "valid", "length_m": 13.0, "min_clearance_m": 0.5}}
+{"timestamp": "2026-12-17T03:59:38.455903", "event": "attempt_completed", "details": {"attempt": 1, "valid_routes_found": 3}}
+{"timestamp": "2026-12-17T03:59:38.458396", "event": "decision_summary", "details": {"preference": "shortest", "attempts": 1, "valid_routes": 3, "rejected_routes": 0, "selected_routes": 3}}

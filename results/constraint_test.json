@@ -1,0 +1,172 @@
+{
+    "schema_version": "1.0",
+    "scene_id": "A",
+    "request": "Find the shortest safe route with maximum altitude 5m and maximum distance 20m",
+    "status": "ok",
+    "preference": "shortest",
+    "constraints_applied": {
+        "start": [
+            1,
+            5,
+            2
+        ],
+        "goal": [
+            9,
+            5,
+            2
+        ],
+        "max_altitude": 5.0,
+        "max_distance": 30,
+        "clearance": 0.5,
+        "obstacle_ids": [
+            "O1"
+        ]
+    },
+    "routes": [
+        {
+            "id": "route_1",
+            "rank": 1,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    1,
+                    2.5,
+                    2
+                ],
+                [
+                    3.5,
+                    2.5,
+                    2
+                ],
+                [
+                    6.5,
+                    2.5,
+                    2
+                ],
+                [
+                    6.5,
+                    5,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 13.0,
+            "min_clearance_m": 0.5,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        },
+        {
+            "id": "route_2",
+            "rank": 2,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    1,
+                    2.5,
+                    2
+                ],
+                [
+                    3.5,
+                    2.5,
+                    2
+                ],
+                [
+                    6.5,
+                    2.5,
+                    2
+                ],
+                [
+                    9,
+                    2.5,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 13.0,
+            "min_clearance_m": 0.5,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        },
+        {
+            "id": "route_3",
+            "rank": 3,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    1,
+                    7.5,
+                    2
+                ],
+                [
+                    3.5,
+                    7.5,
+                    2
+                ],
+                [
+                    6.5,
+                    7.5,
+                    2
+                ],
+                [
+                    6.5,
+                    5,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 13.0,
+            "min_clearance_m": 0.5,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        }
+    ],
+    "recommended_route_id": "route_1",
+    "attempts": 1,
+    "max_attempts": 12,
+    "explanation": "Found 3 valid routes."
+}

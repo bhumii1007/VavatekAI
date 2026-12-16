@@ -1,0 +1,35 @@
+{
+    "schema_version": "1.0",
+    "scene_id": "C",
+    "request": "Find the shortest safe route",
+    "status": "infeasible",
+    "preference": "shortest",
+    "constraints_applied": {
+        "start": [
+            1,
+            5,
+            2
+        ],
+        "goal": [
+            9,
+            5,
+            2
+        ],
+        "max_altitude": 9,
+        "max_distance": 30,
+        "clearance": 0.5,
+        "obstacle_ids": [
+            "wall"
+        ]
+    },
+    "routes": [],
+    "recommended_route_id": null,
+    "attempts": 1,
+    "max_attempts": 12,
+    "explanation": "No safe route exists because a wall separates the start and goal.",
+    "shortfall": {
+        "kind": "proven",
+        "code": "WALL_SEPARATES_START_GOAL",
+        "reason": "A full cross-section obstacle separates start and goal."
+    }
+}
